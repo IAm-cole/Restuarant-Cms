@@ -5,7 +5,7 @@ import { restaurantInfo } from "@/data/restaurant";
 
 export default function Hero() {
   const handleCall = () => {
-    window.location.href = `tel:${restaurantInfo.phone}`;
+    window.location.href = `tel:${restaurantInfo.phone}`
   };
 
   const handleWhatsApp = () => {
